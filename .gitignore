@@ -1,0 +1,6 @@
+```gitignore id="v5o0zg"
+mouse/
+venv/
+__pycache__/
+*.pyc
+```
